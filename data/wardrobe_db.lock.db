@@ -1,0 +1,6 @@
+#FileLock
+#Thu Dec 03 20:23:44 EET 2026
+hostName=Robert
+id=1a23d25ea19ba24f1844141783f55815769b7efd769
+method=file
+server=10.240.8.254\:51613

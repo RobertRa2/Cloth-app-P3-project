@@ -1,0 +1,1 @@
+[Config Info] Successfully loaded configuration from 'config/app.properties'.

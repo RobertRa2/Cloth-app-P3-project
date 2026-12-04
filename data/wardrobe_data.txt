@@ -1,0 +1,17 @@
+# VIRTUAL WARDROBE & AVATAR PERSISTENT DATA FILE
+AVATAR|Robert's Avatar|Neutral|Athletic|180
+OWNER|Robert
+ITEM|TOP-01|White Oversized Tee|TOP|White|Casual|Summer|images/white_tee.jpg
+ITEM|TOP-02|Navy Blue Wool Sweater|TOP|Navy Blue|Casual|Winter|images/navy_sweater.png
+ITEM|TOP-03|Black Silk Button-Up Shirt|TOP|Black|Formal|All-Season|images/black_silk_shirt.jpg
+ITEM|BOT-01|Vintage Blue Denim Jeans|BOTTOM|Blue|Casual|All-Season|images/vintage_jeans.jpg
+ITEM|BOT-02|Tailored Charcoal Trousers|BOTTOM|Charcoal|Formal|All-Season|images/charcoal_trousers.jpg
+ITEM|BOT-03|Beige Summer Chino Shorts|BOTTOM|Beige|Casual|Summer|images/beige_shorts.jpg
+ITEM|SHO-01|Classic White Leather Sneakers|FOOTWEAR|White|Casual|All-Season|images/white_sneakers.png
+ITEM|SHO-02|Black Leather Oxford Shoes|FOOTWEAR|Black|Formal|All-Season|images/black_oxfords.jpg
+ITEM|SHO-03|Waterproof Winter Hiking Boots|FOOTWEAR|Brown|Casual|Winter|images/winter_boots.jpg
+ITEM|OUT-01|Black Leather Biker Jacket|OUTERWEAR|Black|Streetwear|Spring/Fall|images/leather_jacket.jpg
+ITEM|OUT-02|Camel Double-Breasted Trench Coat|OUTERWEAR|Camel|Formal|Spring/Fall|images/camel_coat.jpg
+ITEM|ACC-01|Classic Silver Wristwatch|ACCESSORY|Silver|Formal|All-Season|images/silver_watch.jpg
+ITEM|ACC-02|Dark Tortoise Sunglasses|ACCESSORY|Brown|Casual|Summer|images/sunglasses.png
+OUTFIT|Demo Favorite Look|Weekend Casual|true|TOP:TOP-02;BOTTOM:BOT-02;FOOTWEAR:SHO-02;OUTERWEAR:OUT-01;ACCESSORY:ACC-01
